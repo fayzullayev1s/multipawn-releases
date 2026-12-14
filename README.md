@@ -27,12 +27,12 @@ into training. Nothing to install besides the app itself: the engine is inside.
 
 | Platform | File | Requirements |
 |---|---|---|
-| Windows | `Multichess-Setup-<version>.exe` | Windows 10 / 11, 64-bit |
-| macOS | `Multichess-<version>.dmg` | A recent macOS on Apple Silicon (M1 or newer) |
-| Linux (ARM64) | `Multichess-<version>-aarch64.AppImage` | A recent distribution on a 64-bit ARM computer |
-| Linux (64-bit Intel/AMD) | `Multichess-<version>-x86_64.AppImage` | coming soon |
-| Android | `Multichess-<version>-android-arm64.apk` | Android 9 or newer, a 64-bit phone (almost every phone since 2017) |
-| Android (older phones) | `Multichess-<version>-android-arm32.apk` | Android 9 or newer, a 32-bit phone |
+| Windows | `MultiPawn-Setup-<version>.exe` | Windows 10 / 11, 64-bit |
+| macOS | `MultiPawn-<version>.dmg` | A recent macOS on Apple Silicon (M1 or newer) |
+| Linux (ARM64) | `MultiPawn-<version>-aarch64.AppImage` | A recent distribution on a 64-bit ARM computer |
+| Linux (64-bit Intel/AMD) | `MultiPawn-<version>-x86_64.AppImage` | coming soon |
+| Android | `MultiPawn-<version>-android-arm64.apk` | Android 9 or newer, a 64-bit phone (almost every phone since 2017) |
+| Android (older phones) | `MultiPawn-<version>-android-arm32.apk` | Android 9 or newer, a 32-bit phone |
 
 Get them from the [latest release](../../releases/latest).
 
@@ -41,18 +41,18 @@ Get them from the [latest release](../../releases/latest).
 **Windows**: run the `.exe`. The app is not code-signed yet, so SmartScreen may say "unknown publisher":
 click *More info → Run anyway*.
 
-**macOS**: open the `.dmg` and drag the app to *Applications*. The first time, right-click the app and choose *Open*
+**macOS**: open the `.dmg` and drag MultiPawn to *Applications*. The first time, right-click the app and choose *Open*
 (the app is not notarised yet).
 
 **Linux**: download the AppImage, make it executable and run it:
 
 ```bash
-chmod +x Multichess-*.AppImage
-./Multichess-*.AppImage
+chmod +x MultiPawn-*.AppImage
+./MultiPawn-*.AppImage
 ```
 
 If it complains about FUSE, install it (`libfuse2`, on Ubuntu 24.04 `libfuse2t64`) or start it with
-`APPIMAGE_EXTRACT_AND_RUN=1 ./Multichess-*.AppImage`. On Linux MultiPawn opens in your default web browser (it is the
+`APPIMAGE_EXTRACT_AND_RUN=1 ./MultiPawn-*.AppImage`. On Linux MultiPawn opens in your default web browser (it is the
 same app, served locally on your computer) and closes itself some minutes after you close the browser tab.
 
 **Android**: open the `.apk` on your phone and allow installing from this source when asked. The app is not on
